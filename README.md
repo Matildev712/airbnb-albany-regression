@@ -4,7 +4,7 @@ Building and validating a multiple linear regression model to explain and predic
 
 > Regression Models · BSc in Data Science, ISCTE · 2025/26 · Group project (Beatriz Teixeira, Inês Reis, Leonor Neves and Matilde Valadas)
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote most of the code: data preparation, model building and diagnostics.
 
 ![Airbnb listings in Albany](figures/mapa_albany.jpeg)
 
